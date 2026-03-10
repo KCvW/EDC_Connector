@@ -132,5 +132,5 @@ jackson = ["jackson-annotations", "jackson-databind"]
 
 [plugins]
 edc-build = { id = "org.eclipse.edc.edc-build", version = "1.2.0" }
-shadow = { id = "com.gradleup.shadow", version = "9.3.1" }
+shadow = { id = "com.gradleup.shadow", version = "9.3.2" }
 swagger = { id = "io.swagger.core.v3.swagger-gradle-plugin", version.ref = "swagger" }
